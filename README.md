@@ -1,19 +1,28 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# Basketball Scoreboard
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A simple, interactive basketball game score tracker built with HTML, CSS, and JavaScript. Keep track of points for both Home and Guest teams with a clean, retro digital scoreboard design.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
+## Features
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+- Separate score displays for **Home** and **Guest** teams
+- Quick-add buttons for **+1**, **+2**, and **+3** points on each side
+- Instant, real-time score updates using DOM manipulation
+- Retro scoreboard styling with high-contrast digital score boxes
 
-Happy Coding!
+## Tech Stack
+
+- **HTML5** – Page structure and scoreboard layout
+- **CSS3** – Styling and responsive flexbox layout
+- **JavaScript** – Score tracking and button click logic
+- **Vite** – Local development server and build tool
+
+## Project Structure
+
+```text
+basketball-scoreboard/
+├── index.html       # Scoreboard markup and buttons
+├── index.css        # Styling and theme
+├── index.js         # Scoring logic and DOM updates
+├── package.json     # Project dependencies and scripts
+├── vite.config.js   # Vite configuration
+└── README.md        # Project documentation
